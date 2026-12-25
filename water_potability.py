@@ -1,6 +1,7 @@
-# Dünya Su Kalitesi Tahmini
+# Su İçilebilirliği Tahmini (Water Potability Prediction)
 # Veri seti: https://www.kaggle.com/datasets/adityakadiwal/water-potability
 # Referans: Turkcell Geleceği Yazanlar - Uygulama Tabanlı Makine Öğrenimi, Eğitmen: Kaan Can Yılmaz
+# Eğitimdeki proje adı: Dünya Su Kalitesi Tahmini
 # https://gelecegiyazanlar.turkcell.com.tr/egitimler/uygulama-tabanli-makine-ogrenimi
 # Eğitimdeki kod üzerinde bazı düzeltmeler yapılmıştır (bkz. README)
 
